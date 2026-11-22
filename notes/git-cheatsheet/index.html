@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Frequently used git commands with short explanations" />
+    <meta property="og:title" content="Git Cheat Sheet · Diew" />
+    <meta property="og:description" content="Frequently used git commands with short explanations" />
+    <meta property="og:type" content="article" />
+    <meta property="og:url" content="https://diew.github.io/notes/git-cheatsheet" />
+    <meta property="og:site_name" content="Diew" />
+    <meta property="og:image" content="https://diew.github.io/favicon.svg" />
+    <link rel="canonical" href="https://diew.github.io/notes/git-cheatsheet" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="alternate" type="application/rss+xml" title="Diew" href="/rss.xml" />
+    <title>Git Cheat Sheet · Diew</title>
+    <script type="module" crossorigin src="/assets/index-CK8ZQfqF.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-BXBLY8pJ.css">
+  </head>
+  <body>
+    <!-- Empty shell: all chrome (brand, nav, switcher) is rendered from site.config.ts -->
+    <header class="site-header">
+      <nav class="site-nav" aria-label="Main">
+        <a class="brand" href="/">Diew</a>
+        <div class="nav-links"><a href="/blog/">Blog</a><a href="/notes/">Notes</a><a href="/templates/">Templates</a><a href="/apps">Apps</a><a href="/tags">Tags</a><a href="/search">Search</a><a href="/about">About</a></div>
+        <div class="lang-switch" aria-label="Language" hidden></div>
+      </nav>
+    </header>
+
+    <main id="app" class="site-content slide-in-up">
+    <nav class="back-nav"><a class="back-btn" href="/notes/">← Notes</a></nav>
+    <article class="markdown-body">
+      <header class="doc-header">
+        <h1>Git Cheat Sheet</h1>
+        <p class="doc-meta"></p>
+        <ul class="tag-list"><li class="tag"><a href="/tags/git">#git</a></li><li class="tag"><a href="/tags/cheatsheet">#cheatsheet</a></li></ul>
+      </header>
+      <h2>Getting started</h2>
+<pre><code class="hljs language-bash">git init                    <span class="hljs-comment"># create a new repo</span>
+git <span class="hljs-built_in">clone</span> &lt;url&gt;             <span class="hljs-comment"># clone from remote</span></code></pre><h2>Daily workflow</h2>
+<pre><code class="hljs language-bash">git status                  <span class="hljs-comment"># what changed</span>
+git add .                   <span class="hljs-comment"># stage everything</span>
+git commit -m <span class="hljs-string">&quot;message&quot;</span>     <span class="hljs-comment"># commit</span>
+git <span class="hljs-built_in">log</span> --oneline -10       <span class="hljs-comment"># last 10 commits</span></code></pre><blockquote>
+<p><code>git switch -c branch-name</code> — create + switch in one command (instead of <code>checkout -b</code>)</p>
+</blockquote>
+<h2>Undoing things</h2>
+<table>
+<thead>
+<tr>
+<th>Situation</th>
+<th>Command</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Modified, not staged</td>
+<td><code>git restore &lt;file&gt;</code></td>
+</tr>
+<tr>
+<td>Staged, want to unstage</td>
+<td><code>git restore --staged &lt;file&gt;</code></td>
+</tr>
+<tr>
+<td>Fix last commit message</td>
+<td><code>git commit --amend</code></td>
+</tr>
+<tr>
+<td>Nuke back to a commit</td>
+<td><code>git reset --hard &lt;hash&gt;</code> ⚠️</td>
+</tr>
+</tbody></table>
+<h2>Remotes</h2>
+<pre><code class="hljs language-bash">git push origin main        <span class="hljs-comment"># push</span>
+git pull --rebase           <span class="hljs-comment"># pull without merge commits</span>
+git fetch --all             <span class="hljs-comment"># update remotes without merging</span></code></pre>
+    </article></main>
+
+    <footer class="site-footer">
+      <p id="footer-text"></p>
+    </footer>
+
+  </body>
+</html>

@@ -1,0 +1,194 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Every syntax pattern this site supports — shown rendered, with copy-paste source" />
+    <meta property="og:title" content="Markdown Reference · Diew" />
+    <meta property="og:description" content="Every syntax pattern this site supports — shown rendered, with copy-paste source" />
+    <meta property="og:type" content="article" />
+    <meta property="og:url" content="https://diew.github.io/templates/markdown-reference" />
+    <meta property="og:site_name" content="Diew" />
+    <meta property="og:image" content="https://diew.github.io/favicon.svg" />
+    <link rel="canonical" href="https://diew.github.io/templates/markdown-reference" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="alternate" type="application/rss+xml" title="Diew" href="/rss.xml" />
+    <title>Markdown Reference · Diew</title>
+    <script type="module" crossorigin src="/assets/index-CK8ZQfqF.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-BXBLY8pJ.css">
+  </head>
+  <body>
+    <!-- Empty shell: all chrome (brand, nav, switcher) is rendered from site.config.ts -->
+    <header class="site-header">
+      <nav class="site-nav" aria-label="Main">
+        <a class="brand" href="/">Diew</a>
+        <div class="nav-links"><a href="/blog/">Blog</a><a href="/notes/">Notes</a><a href="/templates/">Templates</a><a href="/apps">Apps</a><a href="/tags">Tags</a><a href="/search">Search</a><a href="/about">About</a></div>
+        <div class="lang-switch" aria-label="Language" hidden></div>
+      </nav>
+    </header>
+
+    <main id="app" class="site-content slide-in-up">
+    <nav class="back-nav"><a class="back-btn" href="/templates/">← Templates</a></nav>
+    <article class="markdown-body">
+      <header class="doc-header">
+        <h1>Markdown Reference</h1>
+        <p class="doc-meta"></p>
+        <ul class="tag-list"><li class="tag"><a href="/tags/template">#template</a></li><li class="tag"><a href="/tags/markdown">#markdown</a></li><li class="tag"><a href="/tags/reference">#reference</a></li></ul>
+      </header>
+      <p>Every pattern the renderer supports. Each section shows the <strong>result</strong> first, then
+the <strong>source</strong> in a fenced block — copy the inner text, not the outer fence.
+If something below looks broken, the renderer is broken: this page doubles as its
+visual test.</p>
+<h2>Text formatting</h2>
+<p><strong>bold</strong>, <em>italic</em>, <em><strong>bold italic</strong></em>, <del>strikethrough</del>, <code>inline code</code>.
+Inline code keeps special characters safe: <code>&lt;div class=&quot;x&quot;&gt;</code>, <code>a &amp;&amp; b</code>, <code>x &lt; y</code>.
+Thai text ทดสอบภาษาไทยคละกับ English ในย่อหน้าเดียว.</p>
+<pre><code class="hljs language-md"><span class="hljs-strong">**bold**</span>, <span class="hljs-emphasis">*italic*</span>, <span class="hljs-strong">**<span class="hljs-emphasis">*bold italic*</span>**</span>, ~~strikethrough~~, <span class="hljs-code">`inline code`</span>.
+Inline code keeps special characters safe: <span class="hljs-code">`&lt;div class=&quot;x&quot;&gt;`</span>, <span class="hljs-code">`a &amp;&amp; b`</span>, <span class="hljs-code">`x &lt; y`</span>.</code></pre><h2>Headings</h2>
+<h3>Third-level heading</h3>
+<h4>Fourth-level heading</h4>
+<pre><code class="hljs language-md"><span class="hljs-section">## Section (use ## and below — the page title is the # heading)</span>
+<span class="hljs-section">### Third-level heading</span>
+<span class="hljs-section">#### Fourth-level heading</span></code></pre><h2>Links</h2>
+<p>Internal link to <a href="/blog/">the blog</a>, external to <a href="https://vitejs.dev">Vite docs</a>,
+and a bare URL that links itself: <a href="https://github.com">https://github.com</a></p>
+<pre><code class="hljs language-md">[<span class="hljs-string">internal link</span>](<span class="hljs-link">/blog/</span>)          ← dead-link-checked at test time
+[<span class="hljs-string">external link</span>](<span class="hljs-link">https://vitejs.dev</span>)
+https://github.com</code></pre><h2>Lists</h2>
+<ul>
+<li>unordered item<ul>
+<li>nested item<ul>
+<li>deeper</li>
+</ul>
+</li>
+</ul>
+</li>
+<li>another item</li>
+</ul>
+<ol>
+<li>first</li>
+<li>second<ol>
+<li>nested ordered</li>
+</ol>
+</li>
+</ol>
+<ul>
+<li><input checked="" disabled="" type="checkbox"> done task</li>
+<li><input disabled="" type="checkbox"> pending task</li>
+</ul>
+<pre><code class="hljs language-md"><span class="hljs-bullet">-</span> unordered item
+<span class="hljs-bullet">  -</span> nested item
+<span class="hljs-bullet">    -</span> deeper
+<span class="hljs-bullet">-</span> another item
+
+<span class="hljs-bullet">1.</span> first
+<span class="hljs-bullet">2.</span> second
+<span class="hljs-bullet">   1.</span> nested ordered
+
+<span class="hljs-bullet">-</span> [x] done task
+<span class="hljs-bullet">-</span> [ ] pending task</code></pre><h2>Blockquote</h2>
+<blockquote>
+<p>A quote with <strong>bold</strong> inside.</p>
+<p>Second paragraph of the same quote.</p>
+<blockquote>
+<p>Nested quote inside.</p>
+</blockquote>
+</blockquote>
+<pre><code class="hljs language-md"><span class="hljs-quote">&gt; A quote with <span class="hljs-strong">**bold**</span> inside.</span>
+<span class="hljs-quote">&gt;
+&gt; Second paragraph of the same quote.</span>
+<span class="hljs-quote">&gt;
+&gt; &gt; Nested quote inside.</span></code></pre><h2>Tables</h2>
+<table>
+<thead>
+<tr>
+<th>Plain</th>
+<th align="left">Left</th>
+<th align="center">Center</th>
+<th align="right">Right</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>a</td>
+<td align="left">b</td>
+<td align="center">c</td>
+<td align="right">d</td>
+</tr>
+<tr>
+<td><code>code</code></td>
+<td align="left">long cell content that wraps across the line without breaking the layout</td>
+<td align="center">✅</td>
+<td align="right">✅</td>
+</tr>
+</tbody></table>
+<pre><code class="hljs language-md">| Plain | Left | Center | Right |
+|-------|:-----|:------:|------:|
+| a     | b    |   c    |     d |
+| <span class="hljs-code">`code`</span>| long cell content wraps safely | ✅ | ✅ |</code></pre><h2>Horizontal rule</h2>
+<hr>
+<pre><code class="hljs language-md">---</code></pre><h2>Images</h2>
+<p><img src="/favicon.svg" alt="favicon"></p>
+<pre><code class="hljs language-md">![<span class="hljs-string">alt text</span>](<span class="hljs-link">/favicon.svg</span>)</code></pre><p>Images must live in <code>public/</code> and be referenced with an absolute path.</p>
+<h2>Code blocks</h2>
+<p>Write the language after the opening fence. Supported: <code>ts</code> <code>js</code> <code>bash</code> <code>sh</code>
+<code>json</code> <code>css</code> <code>html</code> <code>md</code> <code>python</code> <code>py</code> <code>sql</code> <code>yaml</code> <code>diff</code>. Anything else — or no
+language — renders as plain (escaped) code, still safe.</p>
+<pre><code class="hljs language-md"><span class="hljs-code">```ts
+const total: number = items.reduce((sum, item) =&gt; sum + item.price, 0)
+```</span></code></pre><p>To show a fence inside a fence (like the block above), wrap it in four backticks.</p>
+<pre><code class="hljs language-ts"><span class="hljs-keyword">interface</span> <span class="hljs-title class_">User</span> {
+  <span class="hljs-attr">id</span>: <span class="hljs-built_in">string</span>
+  <span class="hljs-attr">name</span>: <span class="hljs-built_in">string</span>
+}
+
+<span class="hljs-keyword">export</span> <span class="hljs-keyword">function</span> <span class="hljs-title function_">greet</span>(<span class="hljs-params"><span class="hljs-attr">user</span>: <span class="hljs-title class_">User</span></span>): <span class="hljs-built_in">string</span> {
+  <span class="hljs-keyword">return</span> <span class="hljs-string">`Hello, <span class="hljs-subst">${user.name}</span>!`</span>
+}</code></pre><pre><code class="hljs language-js"><span class="hljs-keyword">export</span> <span class="hljs-keyword">function</span> <span class="hljs-title function_">greet</span>(<span class="hljs-params">name</span>) {
+  <span class="hljs-keyword">return</span> <span class="hljs-string">`hello <span class="hljs-subst">${name}</span>`</span>
+}</code></pre><pre><code class="hljs language-bash">git add . &amp;&amp; git commit -m <span class="hljs-string">&quot;msg&quot;</span> &amp;&amp; git push</code></pre><pre><code class="hljs language-json"><span class="hljs-punctuation">{</span>
+  <span class="hljs-attr">&quot;ok&quot;</span><span class="hljs-punctuation">:</span> <span class="hljs-literal"><span class="hljs-keyword">true</span></span><span class="hljs-punctuation">,</span>
+  <span class="hljs-attr">&quot;count&quot;</span><span class="hljs-punctuation">:</span> <span class="hljs-number">42</span><span class="hljs-punctuation">,</span>
+  <span class="hljs-attr">&quot;nested&quot;</span><span class="hljs-punctuation">:</span> <span class="hljs-punctuation">{</span> <span class="hljs-attr">&quot;works&quot;</span><span class="hljs-punctuation">:</span> <span class="hljs-string">&quot;yes&quot;</span> <span class="hljs-punctuation">}</span>
+<span class="hljs-punctuation">}</span></code></pre><pre><code class="hljs language-css"><span class="hljs-selector-class">.card</span><span class="hljs-selector-pseudo">:hover</span> {
+  <span class="hljs-attribute">color</span>: <span class="hljs-built_in">var</span>(--page-accent);
+}</code></pre><pre><code class="hljs language-html"><span class="hljs-tag">&lt;<span class="hljs-name">main</span> <span class="hljs-attr">id</span>=<span class="hljs-string">&quot;app&quot;</span>&gt;</span>
+  <span class="hljs-tag">&lt;<span class="hljs-name">p</span>&gt;</span>escaped, not executed<span class="hljs-tag">&lt;/<span class="hljs-name">p</span>&gt;</span>
+<span class="hljs-tag">&lt;/<span class="hljs-name">main</span>&gt;</span></code></pre><pre><code class="hljs language-python"><span class="hljs-keyword">def</span> <span class="hljs-title function_">fib</span>(<span class="hljs-params">n: <span class="hljs-built_in">int</span></span>):
+    a, b = <span class="hljs-number">0</span>, <span class="hljs-number">1</span>
+    <span class="hljs-keyword">while</span> a &lt; n:
+        <span class="hljs-keyword">yield</span> a
+        a, b = b, a + b</code></pre><pre><code class="hljs language-sql"><span class="hljs-keyword">SELECT</span> title, <span class="hljs-type">date</span> <span class="hljs-keyword">FROM</span> posts <span class="hljs-keyword">WHERE</span> draft <span class="hljs-operator">=</span> <span class="hljs-literal">false</span> <span class="hljs-keyword">ORDER</span> <span class="hljs-keyword">BY</span> <span class="hljs-type">date</span> <span class="hljs-keyword">DESC</span>;</code></pre><pre><code class="hljs language-yaml"><span class="hljs-attr">site:</span>
+  <span class="hljs-attr">title:</span> <span class="hljs-string">Diew</span>
+  <span class="hljs-attr">locales:</span> [<span class="hljs-string">en</span>, <span class="hljs-string">th</span>]</code></pre><pre><code class="hljs language-diff"><span class="hljs-deletion">- removed line</span>
+<span class="hljs-addition">+ added line</span>
+  unchanged line</code></pre><p>Unknown language → plain block, no colors, still escaped:</p>
+<pre><code class="hljs">+[-[&gt;&gt;+&lt;&lt;]-]&gt;[&gt;+&lt;&lt;]+&gt;+-</code></pre><p>No language:</p>
+<pre><code class="hljs">plain fenced block
+  preserved   spacing</code></pre><p>A very long line scrolls sideways instead of breaking the layout:</p>
+<pre><code class="hljs language-ts"><span class="hljs-keyword">const</span> veryLongVariableName = <span class="hljs-title function_">someFunction</span>(argumentOne, argumentTwo, argumentThree, argumentFour, argumentFive, argumentSix)</code></pre><h2>Entities &amp; unicode</h2>
+<p>&copy; &amp; &lt;tag&gt; — 5 &lt; 10 &gt; 3 · ✓ ✗ → ← ± × ÷ — – &quot;quotes&quot; &#39;apostrophes&#39;</p>
+<pre><code class="hljs language-md"><span class="hljs-literal">&amp;copy;</span> <span class="hljs-literal">&amp;amp;</span> <span class="hljs-literal">&amp;lt;</span>tag<span class="hljs-literal">&amp;gt;</span> — 5 <span class="hljs-literal">&amp;lt;</span> 10 <span class="hljs-literal">&amp;gt;</span> 3 · ✓ ✗ → ← ± × ÷ — – &quot;quotes&quot; &#x27;apostrophes&#x27;</code></pre><h2>Frontmatter</h2>
+<p>The block at the very top of a file. Every field is optional.</p>
+<pre><code class="hljs language-md">---
+title: Title                    # falls back to the first # heading, then the filename
+date: YYYY-MM-DD                # shows the date and sorts by it
+description: one-line summary   # listings, search results, meta tags
+tags: [one, two]                # creates /tags/one, /tags/two pages
+<span class="hljs-section">draft: true                     # visible only in npm run dev; left out of the built site
+---</span></code></pre><h2>Not supported (by design)</h2>
+<ul>
+<li>Footnotes <code>[^1]</code> — marked core does not ship them</li>
+<li>Math / KaTeX, Mermaid diagrams — render as plain code blocks</li>
+<li>Superscript <code>^x^</code> — not GFM</li>
+</ul>
+<p>Raw HTML passes through unescaped, but prefer plain markdown —
+it stays readable on GitHub.</p>
+
+    </article></main>
+
+    <footer class="site-footer">
+      <p id="footer-text"></p>
+    </footer>
+
+  </body>
+</html>

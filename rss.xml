@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+  <title>Diew</title>
+  <link>https://diew.github.io</link>
+  <description>A personal notebook — notes, blog &amp; whatever I learn</description>
+  <atom:link href="https://diew.github.io/rss.xml" rel="self" type="application/rss+xml" />
+  <lastBuildDate>Sat, 21 Nov 2026 00:00:00 GMT</lastBuildDate>
+    <item>
+      <title>Why This Site Exists</title>
+      <link>https://diew.github.io/blog/why-custom-framework</link>
+      <guid>https://diew.github.io/blog/why-custom-framework</guid>
+      <pubDate>Sat, 21 Nov 2026 00:00:00 GMT</pubDate>
+      <description>How this site split off from npc-jail</description>
+    </item>
+</channel>
+</rss>
